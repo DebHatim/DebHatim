@@ -1,4 +1,4 @@
-Backend Developer specialized in Java and Spring Boot, with a solid foundation in full stack web development. 
+Backend Developer specialized in **Java** and **Spring Boot**, with a solid foundation in full stack web development. 
 
 I like building backends where the architecture actually makes sense and the code doesn't turn into a mess six months later. I apply Clean Code and SOLID because I consider it part of doing the job right, not because a job posting asks for it.
 
@@ -24,7 +24,7 @@ Currently looking for my first stable position as a Java developer, based in Bar
 <summary>Español</summary>
 <br>
 
-Desarrollador backend especializado en Java y Spring Boot, con base sólida en desarrollo web full stack. 
+Desarrollador backend especializado en **Java** y **Spring Boot**, con base sólida en desarrollo web full stack. 
 
 Me gusta construir backends bien estructurados donde la arquitectura tiene sentido y el código se pueda mantener sin que sea un caos en seis meses. Aplico Clean Code y SOLID porque lo considero parte de hacer bien el trabajo, no porque lo pida la oferta.
 
